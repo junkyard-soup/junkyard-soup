@@ -11,6 +11,7 @@
 
 <img src="dreamer.gif">⠀![](https://komarev.com/ghpvc/?username=junkyard-soup&label=birds.&color=526697&style=plastic)⠀<img src="mystic.gif">
 
-<img src="Untitled668_20261031013222.png" width="60%" height="60%">
+<img src="IMG_6086.jpeg" width="40%" height="40%">
+<i>art by me!</i>
 </p>
 </div>
